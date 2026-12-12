@@ -1,26 +1,27 @@
-# Hi, I'm Arindam Sarkar
+# Arindam Sarkar
 
-I work in MIS, billing and operations in Jhargram, West Bengal - invoices, e-way bills, Excel reporting. Outside work I build small tools that fix a problem I ran into myself. Most of them run offline or on free hosting, with no paid APIs.
+I build small tools for problems I run into in paperwork, office operations, and creative work. My background is in MIS, billing, inventory, and dispatch in West Bengal, India.
 
-## Public projects
+## Paperwork and exam tools
 
-| Project | What it does | Link |
-| --- | --- | --- |
-| **FormReady** | Shrinks photos and signatures to a KB limit, turns them into PDFs and packs everything into one ZIP. Runs in the browser; files never leave the device. | [Live site](https://arindamsarkar.github.io/formready/) · [Code](https://github.com/arindamsarkar/formready) |
-| **Photo Edit Prompt Maker** | Offline Android app that writes photo-editing prompts (outfit, pose, background) for ChatGPT, Gemini and similar tools. Rule-based, no network. | [Code and APK](https://github.com/arindamsarkar/photo-edit-prompt-maker) |
-| **Bluetooth Deck** | Android prototype that turns a phone into a Bluetooth keyboard, touchpad and gamepad. Source only - not verified on hardware yet. | [Code](https://github.com/arindamsarkar/bluetooth-deck) |
-| **Open Interview Assistant** | Windows practice tool that runs a local Ollama model and suggests answers while you rehearse interview questions. | [Code](https://github.com/arindamsarkar/open-interview-assistant) |
+- **[FormReady](https://github.com/arindamsarkar/formready)** — Prepare photos, signatures, and PDFs for application upload limits.
+- **[FormFill](https://github.com/arindamsarkar/formfill)** — Place text, ticks, and signatures on PDF forms. Development preview.
+- **[ExamFit](https://github.com/arindamsarkar/examfit)** — Prepare images and documents for exam-application forms.
+- **[Result Studio](https://github.com/arindamsarkar/resultstudio)** — Score mock-exam responses with a reviewed answer key and export the results.
 
-## Other things I've built
+Try [FormReady in your browser](https://arindamsarkar.github.io/formready/). Use sample files when testing or reporting an issue.
 
-Telegram and Discord bots - a budget trip planner, a Clash of Clans progress tracker, a photo editing bot and a market signal bot. They stay private because they hold bot tokens and API keys.
+## Creative tools
 
-## Currently learning
+- **[CodeCRT](https://github.com/arindamsarkar/codecrt)** — Turn images and clips into retro ASCII-style vertical visuals.
+- **[Pocket Studio](https://github.com/arindamsarkar/pocket-studio)** — A browser-based creative studio.
+- **[Photo Edit Prompt Maker](https://github.com/arindamsarkar/photo-edit-prompt-maker)** — Build structured prompts for photo edits without sending your image to the app.
 
-Power BI, SQL and SAP basics, and getting FormReady from "works for me" to something other people can rely on.
+## Other projects
 
-## Elsewhere
+- **[Bluetooth Deck](https://github.com/arindamsarkar/bluetooth-deck)** — An Android Bluetooth keyboard, touchpad, and gamepad prototype.
+- **[Open Interview Assistant](https://github.com/arindamsarkar/open-interview-assistant)** — Practice interview answers with a local AI setup.
 
-- Portfolio: [arindamsarkar.github.io](https://arindamsarkar.github.io/)
-- LinkedIn: [in/arindamsarkar993](https://www.linkedin.com/in/arindamsarkar993)
-- Email: [arindamsarkar993@gmail.com](mailto:arindamsarkar993@gmail.com)
+Each project has its own setup and licensing. Bluetooth Deck is a prototype; physical-device compatibility has not been verified here.
+
+[Portfolio](https://arindamsarkar.github.io/) · [LinkedIn](https://www.linkedin.com/in/arindamsarkar993)
