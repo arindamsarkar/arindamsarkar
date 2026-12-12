@@ -16,7 +16,7 @@ Try [FormReady in your browser](https://arindamsarkar.github.io/formready/). Use
 ## Creative tools
 
 - **[CodeCRT](https://github.com/arindamsarkar/codecrt)** — Turn images and clips into retro ASCII-style vertical visuals.
-- **[Pocket Studio](https://github.com/arindamsarkar/pocket-studio)** — A browser-based creative studio.
+- **[Pocket Studio](https://github.com/arindamsarkar/pocket-studio)** — Play seven virtual instruments and record WAV audio offline.
 - **[Photo Edit Prompt Maker](https://github.com/arindamsarkar/photo-edit-prompt-maker)** — Build structured prompts for photo edits without sending your image to the app.
 
 ## Other projects
