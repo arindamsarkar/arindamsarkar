@@ -2,6 +2,8 @@
 
 I build small tools for problems I run into in paperwork, office operations, and creative work. My background is in MIS, billing, inventory, and dispatch in West Bengal, India.
 
+[![Preview of the portfolio project gallery](docs/images/project-gallery.jpg)](https://arindamsarkar.github.io/)
+
 ## Paperwork and exam tools
 
 - **[FormReady](https://github.com/arindamsarkar/formready)** — Prepare photos, signatures, and PDFs for application upload limits.
